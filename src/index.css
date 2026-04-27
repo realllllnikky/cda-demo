@@ -1,0 +1,37 @@
+:root {
+  --border: #e6e3ea;
+  --accent: #7b4bff;
+  --accent-bg: rgba(123, 75, 255, 0.12);
+  --text: #332d3f;
+  --text-h: #231f30;
+  --bg: #f3f2f8;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+#root {
+  width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
